@@ -1,0 +1,23 @@
+NIHAD — NOTRE HISTOIRE
+======================
+
+Pour voir le site :
+1. Ouvrez le dossier « nihad-anniversaire ».
+2. Double-cliquez sur « index.html ».
+3. Appuyez sur « Ouvrir notre histoire ».
+
+Le site est autonome : les photos, vidéos, styles et animations sont inclus.
+Il est conçu en priorité pour le téléphone et fonctionne aussi sur ordinateur.
+Les quatre vidéos sont au format MP4/H.264 compatible avec les navigateurs mobiles.
+Chaque chapitre possède sa propre page et un bouton pour avancer :
+notre histoire, les photos, les vidéos, la promesse et la clôture.
+
+La date d'anniversaire configurée est le 02/07/2026. La page d'ouverture
+affiche automatiquement le compte à rebours, puis un message spécial ce jour-là.
+
+Pour le partager par un lien public, déposez le contenu complet du dossier
+sur un hébergeur de site statique (Netlify Drop, GitHub Pages, Cloudflare Pages,
+etc.). Ne partagez pas uniquement le fichier index.html : le dossier assets
+doit rester avec lui.
+
+Créé avec amour pour Nihad, de la part d’Ayoub.
